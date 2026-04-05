@@ -1,0 +1,121 @@
+.body{
+  margin: 0;
+    display: flex;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  background-color: black;
+}
+.img{
+    width: 60px;
+    height: 60px;
+    margin-top: 20px;
+}
+.a{
+    background-color: #0C1014;
+    padding: 20px;
+    max-width: 100%;
+    height: 600px   ;
+    
+}
+.heading{
+    color: white;
+    text-align: center;
+}
+.b{
+    background-color: #152127;
+    color: white    ;
+       padding: 50px;
+    width: 180%;
+
+}
+.input{
+    background-color: #152127;
+    border: 2px solid rgb(94, 94, 94);
+    border-radius: 12px;
+    height: 40px;
+    width: 480px;
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    padding: 5px;
+}
+.input:hover{
+    border: 2px solid white;
+    color: white;
+}
+.but{
+    width: 490px;
+    height: 40px;
+    border-radius: 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.butt{
+    width: 490px;
+    height: 40px;
+    border-radius: 12px;
+    background-color: #152127;
+    border: none;
+    color: white;
+}
+.butt:hover{
+    background-color: #2D383D;
+    
+}
+.buttt{
+    width: 490px;
+    height: 40px;
+    border-radius: 12px;
+    background-color: #152127;
+    color: white;
+    border: 2px solid rgb(94, 94, 94);
+}
+.buttt:hover{
+    background-color: #2D383D;
+}
+.butttt{
+    width: 490px;
+    height: 40px;
+    border-radius: 12px;
+    background-color: #152127;
+    color: #4599FF;
+    border: 2px solid #4599FF;
+}
+.butttt:hover{
+    background-color: #2D383D;
+}
+.deco{
+    text-decoration: none;
+    color: white;
+}
+.decoo{
+     color: #4599FF;
+     text-decoration: none;
+}
+.container{
+    display:flex;
+}
+
+.card{
+    width:200px;
+    height:250px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.card2{
+    margin-left:-60px;
+}
+
+.card3{
+    margin-left:-60px;
+}
